@@ -59,7 +59,11 @@ app.get('/divide', (req, res) => {
   res.json({ operation: 'divide', a: nums.a, b: nums.b, result });
 });
 
+<<<<<<< HEAD
 // Server starts here - MAIN branch version
+=======
+// Server starts here - CONFLICT branch version
+>>>>>>> conflict-branch
 
 
 
