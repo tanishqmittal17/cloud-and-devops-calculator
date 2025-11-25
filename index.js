@@ -59,7 +59,8 @@ app.get('/divide', (req, res) => {
   res.json({ operation: 'divide', a: nums.a, b: nums.b, result });
 });
 
-// Server starts here - Feature B version
+// Server starts here - Feature A version
+
 
 
 app.listen(PORT, () => {
